@@ -1,0 +1,21 @@
+.noResults {
+
+    margin-top: 60px;
+
+    text-align: center;
+
+}
+
+.noResults h2 {
+
+    margin-bottom: 15px;
+
+}
+
+.noResults p {
+
+    color: var(--text-secondary);
+
+    margin-top: 10px;
+
+}

@@ -1,0 +1,48 @@
+.title {
+
+    margin-bottom: 30px;
+
+}
+
+.form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    max-width: 700px;
+
+}
+
+.form input,
+.form textarea {
+
+    padding: 14px;
+
+    border-radius: var(--radius);
+
+    border: 1px solid var(--border-color);
+
+    background: var(--card-color);
+
+    color: var(--text-primary);
+
+    font-size: 1rem;
+
+}
+
+.form textarea {
+
+    resize: vertical;
+
+    min-height: 120px;
+
+}
+
+.form button {
+
+    margin-top: 10px;
+
+}

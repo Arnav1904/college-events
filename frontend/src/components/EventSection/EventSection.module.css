@@ -1,0 +1,35 @@
+.section {
+
+    margin-top: 50px;
+
+}
+
+.title {
+
+    margin-bottom: 20px;
+
+}
+
+.header {
+
+    cursor: pointer;
+
+    margin-bottom: 20px;
+
+    user-select: none;
+
+}
+
+.header:hover {
+
+    color: var(--primary-color);
+
+}
+
+.empty {
+
+    color: var(--text-secondary);
+
+    font-style: italic;
+
+}

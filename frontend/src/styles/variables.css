@@ -1,0 +1,37 @@
+:root {
+
+    /* Backgrounds */
+
+    --bg-color: #121212;
+    --surface-color: #1E1E1E;
+    --card-color: #252525;
+
+    /* Primary */
+
+    --primary-color: #3B82F6;
+    --primary-hover: #2563EB;
+
+    /* Text */
+
+    --text-primary: #F5F5F5;
+    --text-secondary: #A1A1AA;
+
+    /* Status */
+
+    --danger: #EF4444;
+    --success: #22C55E;
+
+    /* Borders */
+
+    --border-color: #333333;
+
+    /* Radius */
+
+    --radius: 10px;
+
+    /* Shadows */
+
+    --shadow:
+        0px 4px 12px rgba(0,0,0,0.25);
+
+}
