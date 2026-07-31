@@ -72,23 +72,47 @@ function EventDetails() {
 
                 <h1>{event.event_name}</h1>
 
-                <p><strong>Club:</strong> {event.club_name}</p>
+                <p>
+                    <strong>Club:</strong> {event.club_name}
+                </p>
 
-                <p><strong>Date:</strong> {formatDate(event.event_date)}</p>
+                <p>
+                    <strong>Date:</strong> {formatDate(event.event_date)}
+                </p>
 
-                <p><strong>Time:</strong> {formatTime(event.event_time)}</p>
+                <p>
+                    <strong>Time:</strong>{" "}
+                    {event.event_time
+                        ? formatTime(event.event_time)
+                        : "To Be Announced"}
+                </p>
 
-                <p><strong>Venue:</strong> {event.venue || "TBA"}</p>
+                <p>
+                    <strong>Venue:</strong>{" "}
+                    {event.venue || "To Be Announced"}
+                </p>
 
-                <p><strong>Speaker:</strong> {event.speaker || "TBA"}</p>
+                <p>
+                    <strong>Speaker:</strong>{" "}
+                    {event.speaker || "To Be Announced"}
+                </p>
 
-                <p><strong>Prerequisites:</strong> {event.prerequisites || "None"}</p>
+                <p>
+                    <strong>Prerequisites:</strong>{" "}
+                    {event.prerequisites || "No prerequisites"}
+                </p>
 
-                <p><strong>Description:</strong></p>
+                <p>
+                    <strong>Description:</strong>
+                </p>
 
-                <p>{event.description || "No description available."}</p>
+                <p>
+                    {event.description || "Description not available."}
+                </p>
 
-                <p><strong>Registration Link:</strong></p>
+                <p>
+                    <strong>Registration:</strong>
+                </p>
 
                 {
                     event.registration_link ? (
@@ -105,14 +129,20 @@ function EventDetails() {
 
                     ) : (
 
-                        <p>Not available.</p>
+                        <p>Not Added Yet.</p>
 
                     )
                 }
 
                 <p>
 
-                    <strong>Payment:</strong> ₹{event.payment_amount ?? "0"}
+                    <strong>Payment:</strong>{" "}
+
+                    {
+                        event.payment_amount
+                            ? `₹${event.payment_amount}`
+                            : "Free"
+                    }
 
                 </p>
 
