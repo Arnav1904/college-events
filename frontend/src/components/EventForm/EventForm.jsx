@@ -41,11 +41,34 @@ function EventForm({
 
     function handleSubmit(event) {
 
-        event.preventDefault();
+    event.preventDefault();
 
-        onSubmit(formData);
+    const payload = {
 
-    }
+        ...formData,
+
+        event_time: formData.event_time || null,
+
+        payment_amount:
+            formData.payment_amount === ""
+                ? null
+                : formData.payment_amount,
+
+        venue: formData.venue || null,
+
+        speaker: formData.speaker || null,
+
+        prerequisites: formData.prerequisites || null,
+
+        description: formData.description || null,
+
+        registration_link: formData.registration_link || null,
+
+    };
+
+    onSubmit(payload);
+
+}
 
     return (
 
