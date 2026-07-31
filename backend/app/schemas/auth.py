@@ -9,6 +9,7 @@ class LoginRequest(BaseModel):
 class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
+    club_name: str
 
 
 class TokenData(BaseModel):

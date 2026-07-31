@@ -19,6 +19,13 @@ function App() {
                         element={<Discover />}
                     />
 
+
+                <Route
+                    path="/discover"
+                    element={<Discover />}
+                />
+
+                
                 <Route
                     path="/login"
                     element={<Login />}

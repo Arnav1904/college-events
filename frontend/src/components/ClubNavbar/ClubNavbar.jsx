@@ -10,8 +10,7 @@ function ClubNavbar() {
     localStorage.removeItem("token");
     localStorage.removeItem("club_name");
 
-    navigate("/");
-
+navigate("/login");
 }
     return (
         <nav className={styles.navbar}>
